@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    container_name: cosmetology-booking
+    ports:
+      - "8000:8000"
+    environment:
+      TZ: Europe/Moscow
+      DB_PATH: /data/booking.db
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_FROM: ${SMTP_FROM:-}
+      SMTP_TLS: ${SMTP_TLS:-true}
+    volumes:
+      - booking_data:/data
+    restart: unless-stopped
+
+volumes:
+  booking_data:

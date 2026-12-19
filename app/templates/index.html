@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Запись к косметологу</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Запись к косметологу</h1>
+        <p class="subtitle">Выберите дату, услугу, мастера и время. Работаем Пн–Сб, с 10:00 до 20:00.</p>
+
+        <section class="step">
+            <h2>1. Дата</h2>
+            <input type="date" id="date" class="field">
+        </section>
+
+        <section class="step">
+            <h2>2. Услуга</h2>
+            <div id="services" class="cards"></div>
+        </section>
+
+        <section class="step">
+            <h2>3. Мастер</h2>
+            <div id="masters" class="cards"></div>
+        </section>
+
+        <section class="step">
+            <h2>4. Время</h2>
+            <div id="slots" class="slots"></div>
+            <div id="slot-note" class="note"></div>
+        </section>
+
+        <section class="step" id="summary-section" hidden>
+            <h2>Итого</h2>
+            <div id="summary" class="summary"></div>
+        </section>
+
+        <section class="step">
+            <h2>5. Email</h2>
+            <input type="email" id="email" class="field" placeholder="you@example.com">
+        </section>
+
+        <div class="actions">
+            <button id="book-btn" class="btn btn-primary" disabled>Подтвердить запись</button>
+            <button id="waitlist-btn" class="btn btn-secondary" disabled>Добавьте меня в лист ожидания</button>
+        </div>
+
+        <div id="message" class="message" hidden></div>
+    </main>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
